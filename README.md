@@ -42,7 +42,7 @@ Your goal is to find your way to the exit before time runs out.
 ##  Controls
 
 The game will display the controls at the start, but here's a quick rundown:
--
+
 - Arrow Keys – Move around  
 - Enter – Confirm, continue. 
 - ESC – Quit the game anytime  
@@ -66,23 +66,25 @@ The controls are consistent across all three mini-games, ensuring a smooth gamep
 ##  Tech & Tools
 
 - Language: C  
-- *Library:  [Raylib](https://www.raylib.com/) (Basic Implementation) 
-- *Platform: Cross-platform (Windows, Linux)  
-- *Build Tool: GCC
+- Library:  [Raylib](https://www.raylib.com/) 
+- Platform: Cross-platform (Windows, Linux)  
+- Build Tool: GCC + Make
 
 ---
 
-##  How to Run
-Firstly install Raylib and then use this to compile:
+## How to Run
 
-bash
-gcc -o game.exe b24cs1010_b24cs1052_b24bb1031_b24ee1084_main.c b24cs1010_b24cs1052_b24bb1031_b24ee1084_dragons_egg.c b24cs1010_b24cs1052_b24bb1031_b24ee1084_snitch_escape.c b24cs1010_b24cs1052_b24bb1031_b24ee1084_enchanted_maze.c -lraylib -lGL -lm -lpthread -ldl -lrt
-./game.exe
+### Prerequisites
+- GCC compiler
+- Raylib library
+- GNU Make
 
+### Using Makefile
+```
+make
+make run
+```
 
----
-
-##  Why This?
 
 This project is a fun way to learn game development by working with basic game mechanics, loops, and controls in C. Plus, it's inspired by the magical world of Harry Potter, making it even more exciting. It’s a simple yet challenging way to test your skills!
 
