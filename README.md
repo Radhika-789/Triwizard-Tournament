@@ -1,91 +1,116 @@
-#  The Triwizard Tournament — A C Game Trilogy (Raylib)
+# The Triwizard Tournament
 
-Welcome to The Triwizard Tournament, a fun set of 3 mini-games inspired by the magical world of Harry Potter.
-
-This project is made using C and  basics of Raylib graphics library. The games are played one after another.
+A 2D game trilogy developed in **C** using the **Raylib** graphics library. The project consists of three interconnected mini-games featuring maze navigation, collision detection, enemy interactions, and real-time gameplay mechanics.
 
 ---
 
-##  The 3 Challenges
+## Features
 
-###  1. Get the Dragon’s Egg
-In this game, the player must steal a golden egg from a dragon.
-The dragon throws fireballs, and the player has only 3 lives — each hit takes one life.
-There are 5 locked gates that can only be opened by collecting keys scattered across the area.
-
-To win:
- -Avoid fireballs
- -Collect all 5 keys
- -Reach the golden egg safely
-
----
-
-###  2. Snitch Escape
-In this game, the player moves around a maze to collect all the golden pellets scattered across the map.
-But there’s a catch — two Death Eaters are roaming the maze, trying to catch you!
-
-To win:
- -Collect all the pellets
- -Avoid getting caught by the ghosts
- -If a ghost touches you, it's game over.
+- Three interconnected mini-games with sequential progression
+- Real-time keyboard input handling
+- Collision detection and player-enemy interactions
+- Dynamic maze mechanics and adaptive gameplay
+- Life management and game state transitions
+- Replay functionality
+- Modular C codebase
+- Cross-platform build using GCC and Make
 
 ---
 
-###  3. The Enchanted Maze
-In this final game, you’re dropped into a magical maze where the walls keep moving!
-Even the exit keeps changing, so you have to stay alert.
-Your goal is to find your way to the exit before time runs out.
+## Games
 
+### 1. Dragon's Egg
 
----
+Navigate through obstacles, collect keys to unlock gates, avoid dragon fireballs, and retrieve the golden egg while managing limited lives.
 
-##  Controls
+### 2. Snitch Escape
 
-The game will display the controls at the start, but here's a quick rundown:
+Explore a maze, collect all pellets, and avoid pursuing enemies to complete the level.
 
-- Arrow Keys – Move around  
-- Enter – Confirm, continue. 
-- ESC – Quit the game anytime  
+### 3. Enchanted Maze
 
-The controls are consistent across all three mini-games, ensuring a smooth gameplay experience.
+Escape a dynamically changing maze where the goal location changes during gameplay, requiring continuous path replanning.
 
 ---
 
-##  Game Flow
+## Technologies Used
 
-- Start from the main menu, where you can view the instructions.
-- Press ENTER to begin the first challenge.
-- Play all three games in sequence, win or lose.
-- After completing all tasks:
-  - If you win all three, you win the Triwizard Cup.
-  - If you lose any game, you lose the tournament.
-- At the end, you’ll have the option to replay the tournament or exit.
+- **Language:** C
+- **Graphics Library:** Raylib
+- **Build System:** GCC + Make
+- **Platform:** Windows, Linux
 
 ---
 
-##  Tech & Tools
+## Concepts Used
 
-- Language: C  
-- Library:  [Raylib](https://www.raylib.com/) 
-- Platform: Cross-platform (Windows, Linux)  
-- Build Tool: GCC + Make
+- Modular Programming
+- Structures
+- Arrays
+- Dynamic Memory Allocation
+- Linked Lists
+- Collision Detection
+- Event Handling
+- Real-Time Rendering
+- State Management
 
 ---
 
-## How to Run
+## Project Structure
+
+```
+.
+├── main.c
+├── dragons_egg.c
+├── snitch_escape.c
+├── enchanted_maze.c
+├── ALL_GAMES_H.h
+├── Makefile
+└── README.md
+```
+
+---
+
+## Build Instructions
 
 ### Prerequisites
-- GCC compiler
-- Raylib library
-- GNU Make
 
-### Using Makefile
+- GCC Compiler
+- Raylib Library
+- GNU Make (Linux) / MinGW Make (Windows)
+
+### Windows (MinGW)
+
+```bash
+mingw32-make
+.\game.exe
 ```
+
+### Linux
+
+```bash
 make
-make run
+./game.exe
 ```
 
+---
 
-This project is a fun way to learn game development by working with basic game mechanics, loops, and controls in C. Plus, it's inspired by the magical world of Harry Potter, making it even more exciting. It’s a simple yet challenging way to test your skills!
+## Screenshots
+
+### Main Menu
+
+![Main Menu](images/main_menu.png)
+
+### Dragon's Egg
+
+![Dragon's Egg](images/dragon_egg.png)
+
+### Snitch Escape
+
+![Snitch Escape](images/snitch_escape.png)
+
+### Enchanted Maze
+
+![Enchanted Maze](images/enchanted_maze.png)
 
 ---
